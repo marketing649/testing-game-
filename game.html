@@ -1,0 +1,119 @@
+<!-- 📊 Interactive Scenario - Data Detective Theme -->
+<style>
+  .detective-section {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 24px;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+    font-family: "Inter", system-ui, sans-serif;
+    line-height: 1.6;
+  }
+  .detective-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #2a2a2a;
+  }
+  .clue {
+    margin: 12px 0;
+    padding: 14px;
+    background: #f7f9fc;
+    border-radius: 8px;
+    cursor: pointer;
+    border-left: 4px solid #2a9d8f;
+    transition: all 0.3s ease;
+  }
+  .clue:hover {
+    background: #eefefb;
+  }
+  .clue h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .clue p {
+    display: none;
+    margin-top: 10px;
+    font-size: 0.95rem;
+    color: #444;
+  }
+  .clue.open p {
+    display: block;
+  }
+  .detective-points {
+    margin: 24px 0;
+    padding: 18px;
+    background: #fafafa;
+    border-radius: 8px;
+  }
+  .detective-points ul {
+    list-style: "🔎 ";
+    padding-left: 22px;
+  }
+  .takeaway {
+    padding: 18px;
+    border-radius: 10px;
+    background: #eefefb;
+    border-left: 4px solid #2a9d8f;
+    font-weight: 500;
+    color: #333;
+  }
+</style>
+
+<div class="detective-section">
+  <h2>📊 The Importance of Analysis</h2>
+  <p>
+    Imagine this: A brand-new electric car is launched. It looks sleek, it’s built well, and early tests say it’s safe. 🚗⚡ 
+    But after a few months, customers start noticing the battery doesn’t last as long as promised.
+  </p>
+
+  <!-- Interactive clues -->
+  <div class="clue">
+    <h3>🔍 How do people really drive the cars? <span>➕</span></h3>
+    <p>Driving patterns (speed, braking, distance) reveal stress points on the battery. Analysts look for hidden patterns that testing didn’t catch.</p>
+  </div>
+
+  <div class="clue">
+    <h3>🔥 Are the batteries overheating under certain conditions? <span>➕</span></h3>
+    <p>Heat accelerates battery degradation. Analysts cross-check climate data with performance to find hotspots of risk.</p>
+  </div>
+
+  <div class="clue">
+    <h3>⚡ Do charging habits affect performance? <span>➕</span></h3>
+    <p>Frequent rapid charging can wear out cells faster. Analysts compare charging behavior with long-term health to recommend smarter practices.</p>
+  </div>
+
+  <div class="detective-points">
+    <h3>What analysis does in engineering:</h3>
+    <ul>
+      <li><strong>Finding root causes</strong> – Digging to the bottom of problems instead of treating symptoms.</li>
+      <li><strong>Making improvements</strong> – Insights help engineers design smarter, safer systems.</li>
+      <li><strong>Predicting the future</strong> – Forecast failures before they happen.</li>
+      <li><strong>Saving time & money</strong> – Prevent costly mistakes by solving issues early.</li>
+      <li><strong>Driving innovation</strong> – New ideas often come from hidden insights in data.</li>
+    </ul>
+  </div>
+
+  <div class="takeaway">
+    🕵️ Just like detectives solve mysteries, analysts solve engineering puzzles.  
+    Creators imagine, makers build, testers check, and fixers repair —  
+    but analysts make sense of it all, ensuring decisions are based on <strong>evidence, not guesswork</strong>.
+  </div>
+</div>
+
+<script>
+  // Toggle clue answers open/closed
+  document.querySelectorAll(".clue").forEach(clue => {
+    clue.addEventListener("click", () => {
+      clue.classList.toggle("open");
+      const icon = clue.querySelector("span");
+      icon.textContent = clue.classList.contains("open") ? "➖" : "➕";
+    });
+  });
+</script>
